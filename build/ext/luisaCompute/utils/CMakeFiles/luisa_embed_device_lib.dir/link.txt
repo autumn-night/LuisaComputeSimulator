@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/luisa_embed_device_lib.dir/embed_device_lib.cpp.o -o ../../../bin/luisa_embed_device_lib  -Wl,-rpath,"\$ORIGIN:\$ORIGIN/../bin:\$ORIGIN/../lib"

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/_deps/luisa_compute-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

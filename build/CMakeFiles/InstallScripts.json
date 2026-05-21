@@ -1,0 +1,33 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/utils/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/ext/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/ext/spdlog/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/ext/reproc/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/ext/reproc/reproc/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/ext/reproc/reproc++/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/ext/stb/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/core/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/vstl/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/ast/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/xir/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/rust/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/runtime/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/ir/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/dsl/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/osl/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/gui/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/backends/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/backends/common/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/backends/common/hlsl/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/backends/validation/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/api/cmake_install.cmake",
+		"/home/fct_traffic/ipc/LuisaComputeSimulator/build/ext/luisaCompute/src/clangcxx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

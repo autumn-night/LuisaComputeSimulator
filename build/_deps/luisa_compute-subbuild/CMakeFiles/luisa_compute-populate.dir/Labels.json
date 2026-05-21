@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/fct_traffic/ipc/LuisaComputeSimulator/build/_deps/luisa_compute-subbuild/CMakeFiles/luisa_compute-populate"
+		},
+		{
+			"file" : "/home/fct_traffic/ipc/LuisaComputeSimulator/build/_deps/luisa_compute-subbuild/CMakeFiles/luisa_compute-populate.rule"
+		},
+		{
+			"file" : "/home/fct_traffic/ipc/LuisaComputeSimulator/build/_deps/luisa_compute-subbuild/CMakeFiles/luisa_compute-populate-complete.rule"
+		},
+		{
+			"file" : "/home/fct_traffic/ipc/LuisaComputeSimulator/build/_deps/luisa_compute-subbuild/luisa_compute-populate-prefix/src/luisa_compute-populate-stamp/luisa_compute-populate-build.rule"
+		},
+		{
+			"file" : "/home/fct_traffic/ipc/LuisaComputeSimulator/build/_deps/luisa_compute-subbuild/luisa_compute-populate-prefix/src/luisa_compute-populate-stamp/luisa_compute-populate-configure.rule"
+		},
+		{
+			"file" : "/home/fct_traffic/ipc/LuisaComputeSimulator/build/_deps/luisa_compute-subbuild/luisa_compute-populate-prefix/src/luisa_compute-populate-stamp/luisa_compute-populate-download.rule"
+		},
+		{
+			"file" : "/home/fct_traffic/ipc/LuisaComputeSimulator/build/_deps/luisa_compute-subbuild/luisa_compute-populate-prefix/src/luisa_compute-populate-stamp/luisa_compute-populate-install.rule"
+		},
+		{
+			"file" : "/home/fct_traffic/ipc/LuisaComputeSimulator/build/_deps/luisa_compute-subbuild/luisa_compute-populate-prefix/src/luisa_compute-populate-stamp/luisa_compute-populate-mkdir.rule"
+		},
+		{
+			"file" : "/home/fct_traffic/ipc/LuisaComputeSimulator/build/_deps/luisa_compute-subbuild/luisa_compute-populate-prefix/src/luisa_compute-populate-stamp/luisa_compute-populate-patch.rule"
+		},
+		{
+			"file" : "/home/fct_traffic/ipc/LuisaComputeSimulator/build/_deps/luisa_compute-subbuild/luisa_compute-populate-prefix/src/luisa_compute-populate-stamp/luisa_compute-populate-test.rule"
+		},
+		{
+			"file" : "/home/fct_traffic/ipc/LuisaComputeSimulator/build/_deps/luisa_compute-subbuild/luisa_compute-populate-prefix/src/luisa_compute-populate-stamp/luisa_compute-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"luisa_compute-populate"
+		],
+		"name" : "luisa_compute-populate"
+	}
+}

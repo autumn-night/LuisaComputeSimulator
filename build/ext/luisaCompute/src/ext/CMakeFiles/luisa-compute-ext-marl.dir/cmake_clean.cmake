@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/debug.cpp.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/debug.cpp.o.d"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/memory.cpp.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/memory.cpp.o.d"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_aarch64.c.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_aarch64.c.o.d"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_arm.c.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_arm.c.o.d"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_asm_aarch64.S.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_asm_arm.S.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_asm_loongarch64.S.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_asm_mips64.S.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_asm_ppc64.S.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_asm_rv64.S.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_asm_x64.S.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_asm_x86.S.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_loongarch64.c.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_loongarch64.c.o.d"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_mips64.c.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_mips64.c.o.d"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_ppc64.c.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_ppc64.c.o.d"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_rv64.c.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_rv64.c.o.d"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_windows.cpp.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_windows.cpp.o.d"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_x64.c.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_x64.c.o.d"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_x86.c.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/osfiber_x86.c.o.d"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/scheduler.cpp.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/scheduler.cpp.o.d"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/thread.cpp.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/thread.cpp.o.d"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/trace.cpp.o"
+  "CMakeFiles/luisa-compute-ext-marl.dir/marl/src/trace.cpp.o.d"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang ASM C CXX)
+  include(CMakeFiles/luisa-compute-ext-marl.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

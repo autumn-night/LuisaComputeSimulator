@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/app_integration.dir/Application/app_integration.cpp.o -o bin/app_integration  -Wl,-rpath,/home/fct_traffic/ipc/LuisaComputeSimulator/build/bin libluisa-compute-solver-lib.a bin/libluisa-xir.so bin/libluisa-dsl.so bin/libluisa-osl.so bin/libluisa-runtime.so bin/libluisa-ast.so bin/libluisa-core.so -ldl

@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "../../../../../bin/libluisa-validation-layer.so"
+  "../../../../../lib/libluisa-validation-layer.pdb"
+  "CMakeFiles/luisa-compute-validation-layer.dir/accel.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/accel.cpp.o.d"
+  "CMakeFiles/luisa-compute-validation-layer.dir/curve.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/curve.cpp.o.d"
+  "CMakeFiles/luisa-compute-validation-layer.dir/device.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/device.cpp.o.d"
+  "CMakeFiles/luisa-compute-validation-layer.dir/dstorage_ext_impl.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/dstorage_ext_impl.cpp.o.d"
+  "CMakeFiles/luisa-compute-validation-layer.dir/dx_cuda_interop_impl.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/dx_cuda_interop_impl.cpp.o.d"
+  "CMakeFiles/luisa-compute-validation-layer.dir/dx_hdr_ext_impl.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/dx_hdr_ext_impl.cpp.o.d"
+  "CMakeFiles/luisa-compute-validation-layer.dir/motion_instance.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/motion_instance.cpp.o.d"
+  "CMakeFiles/luisa-compute-validation-layer.dir/native_res_ext_impl.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/native_res_ext_impl.cpp.o.d"
+  "CMakeFiles/luisa-compute-validation-layer.dir/pinned_mem_impl.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/pinned_mem_impl.cpp.o.d"
+  "CMakeFiles/luisa-compute-validation-layer.dir/raster_ext_impl.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/raster_ext_impl.cpp.o.d"
+  "CMakeFiles/luisa-compute-validation-layer.dir/resource.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/resource.cpp.o.d"
+  "CMakeFiles/luisa-compute-validation-layer.dir/rw_resource.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/rw_resource.cpp.o.d"
+  "CMakeFiles/luisa-compute-validation-layer.dir/sparse_heap.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/sparse_heap.cpp.o.d"
+  "CMakeFiles/luisa-compute-validation-layer.dir/stats.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/stats.cpp.o.d"
+  "CMakeFiles/luisa-compute-validation-layer.dir/stream.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/stream.cpp.o.d"
+  "CMakeFiles/luisa-compute-validation-layer.dir/vk_cuda_interop_impl.cpp.o"
+  "CMakeFiles/luisa-compute-validation-layer.dir/vk_cuda_interop_impl.cpp.o.d"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/luisa-compute-validation-layer.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
